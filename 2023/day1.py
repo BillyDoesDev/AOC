@@ -109,8 +109,6 @@ if __name__ == "__main__":
     # with open("input") as f:
     #     part_2(f.read())
 
-    # print(get_digits("cjfjpcrpcn7rlrlrxslmhpt56189"))
-    # print(get_digits("bzxt439"))
     # print(get_digits("fourone5"))
     # print(get_digits("threeight"))
     # print(get_digits("mhcvqmsg7bdj"))
