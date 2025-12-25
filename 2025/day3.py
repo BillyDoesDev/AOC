@@ -42,11 +42,13 @@ def max_joltage2(joltage: str) -> int:
     return int(temp)
 
 
-total_joltage = 0
+total_joltage1 = 0
+total_joltage2 = 0
 
 for joltage in joltages.splitlines():
-    total_joltage += max_joltage2(joltage)
+    total_joltage1 += max_joltage1(joltage)
+    total_joltage2 += max_joltage2(joltage)
 
-print(total_joltage)
+print(total_joltage1, total_joltage2)
 
 # print(max_joltage2("811111111111119"))

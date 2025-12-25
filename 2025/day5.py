@@ -37,7 +37,7 @@ def part1():
 
     fresh = 0
     for x in database[split_ + 1 :]:
-        fresh += is_fresh(int(x))
+        fresh += is_fresh(int(x), ranges)
 
     print(fresh)
 
@@ -72,5 +72,5 @@ def part2():
 
     print(fresh)
 
-
+part1()
 part2()

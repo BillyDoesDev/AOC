@@ -22,13 +22,16 @@ def is_invalid2(id_: str) -> bool:
     return False
 
 
-invalid_sum = 0
+invalid_sum1 = 0
+invalid_sum2 = 0
 for range_ in ranges.split(","):
     start, stop = map(int, range_.split("-"))
     for i in range(start, stop + 1):
+        if is_invalid1(str(i)):
+            invalid_sum1 += i
         if is_invalid2(str(i)):
-            invalid_sum += i
+            invalid_sum2 += i
 
-print(invalid_sum)
+print(invalid_sum1, invalid_sum2)
 
 # print(is_invalid2("2121212121"))

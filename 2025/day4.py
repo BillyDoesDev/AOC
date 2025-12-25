@@ -42,6 +42,8 @@ def get_accessible():
 
     return (accessible, non_rolls)
 
+print(get_accessible()[0])
+
 
 def construct_rolls(non_rolls: List[Tuple[int, int]]):
     rolls = []
