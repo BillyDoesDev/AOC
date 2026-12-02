@@ -2,6 +2,7 @@
 env/
 .env
 input*
+sample.txt
 uv.lock
 *spam*
 *temp*
