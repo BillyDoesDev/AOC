@@ -78,33 +78,27 @@ func part2(input []string) int {
 		op_idx int
 	}
 
-	visited := make(map[screen_op]int)
-	freq := make(map[string]int)
+	visited := map[screen_op]bool{}
+	set := map[string]bool{}
 	sum := 0
 
 	var dfs func(screen string, op_idx int)
 	dfs = func(screen string, op_idx int) {
-		// base case 1
-		if op_idx >= len(input) {
+		// base case
+		if visited[screen_op{screen, op_idx}] {
 			return
-		}
-		// base case 2
-		_, ok := visited[screen_op{screen, op_idx}]
-		if ok {
-			return // been here before
 		}
 
 		s := push_button_safe(screen, input[op_idx])
 		// fmt.Printf("on screen: %s opn: %s gives: %s\n", screen, input[op_idx], s)
 
-		_, ok_ := freq[s]
-		if !ok_ {
+		if !set[s] {
 			vvv, _ := strconv.Atoi(s)
 			sum += vvv
 		}
-		freq[s]++
+		set[s] = true // add to set
 
-		visited[screen_op{screen, op_idx}]++
+		visited[screen_op{screen, op_idx}] = true
 
 		// this pattern is basically used when you don't know how many iterations you'll need
 		for i := range len(input) {
