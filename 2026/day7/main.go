@@ -79,4 +79,6 @@ func main() {
 	}
 
 	fmt.Printf("Part 1: %v\n", part1(adj, "SHOVEL"))
+	// part 2 (and part 1, also) in python, sorry :/
+	// just had to use a symbolic solver
 }
